@@ -1,0 +1,11 @@
+words=[
+"cobra",
+"butterfly",
+"honey",
+"elephant",
+"basket",
+"wonderful",
+"america",
+"cobra",
+"peacock"
+]
